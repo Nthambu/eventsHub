@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  baseUrl: 'https://madfuns-backend.onrender.com'
+  baseUrl: 'madfunsbackend-production.up.railway.app'
 };

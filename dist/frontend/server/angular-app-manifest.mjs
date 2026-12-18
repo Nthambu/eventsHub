@@ -6,7 +6,7 @@ export default {
   locale: undefined,
   routes: [
   {
-    "renderMode": 2,
+    "renderMode": 0,
     "route": "/"
   },
   {
@@ -14,12 +14,20 @@ export default {
     "route": "/event/*"
   },
   {
-    "renderMode": 0,
+    "renderMode": 1,
     "route": "/checkout"
   },
   {
-    "renderMode": 0,
+    "renderMode": 1,
     "route": "/success"
+  },
+  {
+    "renderMode": 0,
+    "route": "/privacy-policy"
+  },
+  {
+    "renderMode": 0,
+    "route": "/refund-policy"
   },
   {
     "renderMode": 0,
@@ -29,8 +37,7 @@ export default {
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    'index.csr.html': {size: 1226, hash: '92fca692c2c52b7c9112cdc1bb7e4a1e3b8df0a68b748fa5863cc30a8d093371', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
-    'index.server.html': {size: 1766, hash: 'e2512b6743cf1f014e58604e07bb03d94607d71c14e89f09746fcacaa4c9b279', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
-    'index.html': {size: 12201, hash: 'c3d04dcced23781fd66ef9d8f1f0b7cf0f93266ab438fedf5a47f7e027aba50c', text: () => import('./assets-chunks/index_html.mjs').then(m => m.default)}
+    'index.csr.html': {size: 3324, hash: '1f7054c3a19c2acedc9a420380a4fda30c4489c90db26072be5f9fa6b2481208', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
+    'index.server.html': {size: 3864, hash: '12dd49cf84d50287141279152a81a948ffc6eb34c5ec3c1f5e16eabc104dcf04', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)}
   },
 };

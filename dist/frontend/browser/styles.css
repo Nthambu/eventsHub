@@ -243,7 +243,7 @@ body {
 }
 .ecard-img {
   width: 100%;
-  height: 280px;
+  height: 350px;
   background:
     linear-gradient(
       135deg,
@@ -481,6 +481,11 @@ body {
 }
 .fw-600 {
   font-weight: 600;
+}
+.nav-logo > img,
+.lp-footer-logo > img {
+  height: 24px;
+  width: 24px;
 }
 
 /* node_modules/ngx-toastr/toastr.css */

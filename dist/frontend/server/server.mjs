@@ -47855,10 +47855,7 @@ app.use((req, res, next) => {
 });
 if (isMainModule(import.meta.url) || process.env["pm_id"]) {
   const port = process.env["PORT"] || 4e3;
-  app.listen(port, (error) => {
-    if (error) {
-      throw error;
-    }
+  app.listen(port, () => {
     console.log(`Node Express server listening on http://localhost:${port}`);
   });
 }
